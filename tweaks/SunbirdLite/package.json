@@ -1,0 +1,121 @@
+{
+  "id": "lite.sunbird.discord",
+  "name": "Sunbird Lite",
+  "version": "1.2",
+  "author": "Unofficial, after Sunbird (EUPL-1.2)",
+  "section": "Apps",
+  "app": "com.hammerandchisel.discord",
+  "description": "Sunbird's clear-urls, fix-embeds and no-haptics, with the telemetry of the native client switched off and experimental silent typing.",
+  "prefs": [
+    {
+      "key": "clean",
+      "title": "Strip trackers from pasted links",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "cleanCopied",
+      "title": "Strip trackers from copied links",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "twitter",
+      "title": "Fix X / Twitter embeds",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "twitterDomain",
+      "title": "X / Twitter mirror",
+      "kind": "choice",
+      "default": "fixupx.com",
+      "options": [
+        "fixupx.com",
+        "fxtwitter.com",
+        "vxtwitter.com"
+      ]
+    },
+    {
+      "key": "customTwitter",
+      "title": "Custom X / Twitter mirror",
+      "kind": "text",
+      "default": ""
+    },
+    {
+      "key": "instagram",
+      "title": "Fix Instagram embeds",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "instagramDomain",
+      "title": "Instagram mirror",
+      "kind": "choice",
+      "default": "kkinstagram.com",
+      "options": [
+        "kkinstagram.com",
+        "eeinstagram.com",
+        "vxinstagram.com",
+        "instagramez.com"
+      ]
+    },
+    {
+      "key": "customInstagram",
+      "title": "Custom Instagram mirror",
+      "kind": "text",
+      "default": ""
+    },
+    {
+      "key": "tiktok",
+      "title": "Fix TikTok embeds",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "tiktokDomain",
+      "title": "TikTok mirror",
+      "kind": "choice",
+      "default": "tnktok.com",
+      "options": [
+        "tnktok.com",
+        "vxtiktok.com",
+        "tfxktok.com"
+      ]
+    },
+    {
+      "key": "customTiktok",
+      "title": "Custom TikTok mirror",
+      "kind": "text",
+      "default": ""
+    },
+    {
+      "key": "customRules",
+      "title": "Other rewrites (from=to, from=to)",
+      "kind": "text",
+      "default": ""
+    },
+    {
+      "key": "noTelemetry",
+      "title": "Block telemetry (native client)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "silentTyping",
+      "title": "Silent typing (experimental)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "noHaptics",
+      "title": "No haptics",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "kind": "note",
+      "title": "Links are rewritten when you paste them, before you send. Telemetry is switched off inside Discord's native client while it runs; it is put back as it was when this is turned off."
+    }
+  ]
+}
